@@ -1,0 +1,137 @@
+<html>
+<head>
+    <title>Gallery | De'Luna Cafe</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<header class="navbar">
+    <div class="logo">
+        <img src="images/logo.png" alt="De'Luna Café Logo">
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="comingsoon.html">Coming Soon</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Gallery Section -->
+<section class="gallery-page">
+    <h2>Our Cafe Moments</h2>
+    <p class="gallery-desc">
+        A glimpse into our ambience, handcrafted beverages, and unforgettable moments at De'Luna Café.
+    </p>
+
+    <table class="gallery-table">
+        <!-- Row 1: 2 images -->
+        <tr>
+            <td>
+                <img src="images/cafeexterior2.png" alt="Cafe Exterior" height="350">
+                <p>Warm & Elegant Exterior</p>
+            </td>
+            <td>
+                <img src="images/dining space gallery.png" alt="Dining Space">
+                <p>Comfortable Dining Spaces</p>
+            </td>
+        </tr>
+
+        <!-- Row 2: 2 images -->
+        <tr>
+            <td>
+                <img src="images/pizza.jpg" alt="Pizza">
+                <p>Freshly Made Food</p>
+            </td>
+            <td>
+                <img src="images/Cookies & Cream Milkshake.jpg" alt="Signature Drink">
+                <p>One of Our Drinks Creation</p>
+            </td>
+        </tr>
+
+        <!-- Row 3: 2 images -->
+        <tr>
+            <td>
+                <img src="images/cafeowners.png" alt="Barista">
+                <p>Managers of the cafe</p>
+            </td>
+            <td>
+                <img src="images/award winning gallery.png" alt="Cafe Owners">
+                <p>We earned multiple awards</p>
+            </td>
+        </tr>
+    </table>
+</section>
+
+<!-- Footer -->
+   <footer class="footer">
+            <div class="footer-container">
+
+                <!-- Brand -->
+                <div class="footer-col">
+                    <img src="images/logo.png" alt="De'Luna Café Logo" class="footer-logo">
+                    <h4>De'Luna Café</h4>
+                    <p>Where elegance meets comfort.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="comingsoon.html">Coming Soon</a></li>
+                        <li><a href="contactus.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>16-1, Jalan Prima Setapak, 53100 Kuala Lumpur</p>
+                    <p>+60 18-313 9031</p>
+                    <p>delunacafe@gmail.com</p>
+                    <p>Daily: 07:00 AM – 10:00 PM</p>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/delunacafe__/">Instagram</a><br>
+                        <a href="https://www.tiktok.com/@d.luna.cafe1?_r=1&_t=ZS-93TuY3eqrHZ">Tiktok</a><br>
+                        <a href="https://wa.link/30wp1g">WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2023 De’Luna Café. All rights reserved.</p>
+                <p class="footer-dates">
+                Website created on: 6 January 2026 | Last updated: <span id="lastUpdated"></span>
+                </p>
+            </div>
+
+        </footer>
+
+        <script>
+        document.getElementById("lastUpdated").textContent = document.lastModified;
+        </script>
+        
+        <script src="index.js"></script>
+
+</body>
+</html>

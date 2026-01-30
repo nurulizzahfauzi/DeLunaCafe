@@ -1,0 +1,206 @@
+*body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f1ec;
+}
+
+/* About Section */
+.about-section {
+    padding: 100px 10%;
+    background-color: #f5f1ec;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Text */
+.about-text {
+    flex: 1;
+}
+
+.about-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #4b1f1f;
+    margin-bottom: 10px;
+}
+
+.about-text .tagline {
+    font-style: italic;
+    color: #8b6b4f;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: #333;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.about-text p {
+    text-align: justify;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Tagline special */
+.about-text .tagline {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 30px;
+    color: #8b6b4f;
+}
+
+
+/* Image */
+.about-image {
+    flex: 1;
+}
+
+.image-wrapper {
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+.image-wrapper img {
+    width: 80%;
+    height: auto;
+    border-radius: 18px;
+}
+
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Vision & Mission Section */
+.vision-mission-section {
+    background-color: #ffffff;
+    padding: 80px 10%;
+}
+
+.vm-container {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+/* Vision & Mission Boxes */
+.vision-box,
+.mission-box {
+    flex: 1;
+    background-color: #f5f1ec;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+.vision-box h2,
+.mission-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #4b2e1f;
+    margin-bottom: 20px;
+}
+
+/* Text */
+.vision-box p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* Mission List */
+.mission-box ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.mission-box ul li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 15px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.mission-box ul li::before {
+    content: "☾";
+    position: absolute;
+    left: 0;
+    color: #8b6b4f;
+    font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .vm-container {
+        flex-direction: column;
+    }
+}
+
+/* ================= HOVER EFFECT ================= */
+
+/* Vision & Mission Box Hover */
+.vision-box,
+.mission-box {
+    transition: all 0.4s ease;
+}
+
+.vision-box:hover,
+.mission-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Heading Hover */
+.vision-box h2,
+.mission-box h2 {
+    transition: color 0.3s ease;
+}
+
+.vision-box:hover h2,
+.mission-box:hover h2 {
+    color: #d4a373;
+}
+
+/* Mission List Hover */
+.mission-box ul li {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.mission-box ul li:hover {
+    transform: translateX(6px);
+    color: #4b2e1f;
+}
+
+/* Moon Icon Hover */
+.mission-box ul li::before {
+    transition: transform 0.3s ease;
+}
+
+.mission-box ul li:hover::before {
+    transform: rotate(15deg) scale(1.1);
+}
+
+
+
+.vision-box:hover,
+.mission-box:hover {
+    background: linear-gradient(145deg, #f8f4ef, #efe6dc);
+}

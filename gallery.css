@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+}
+
+/* ===== Gallery Page ===== */
+.gallery-page {
+    padding: 140px 80px 100px;
+    background-image: url(images/grainy_bg.png);
+    background-repeat: repeat;   
+    background-size:  200px 200px;       
+    color: #3a2a1e;
+    text-align: center;
+}
+
+.gallery-page h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.gallery-desc {
+    font-size: 16px;
+    max-width: 700px;
+    margin: 0 auto 60px;
+    line-height: 1.8;
+}
+
+/* ===== Table Gallery ===== */
+.gallery-table {
+    width: 100%;
+    border-spacing: 30px;
+}
+
+.gallery-table td {
+    background: #b4a58a;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.gallery-table td:hover {
+    transform: translateY(-6px);
+}
+
+.gallery-table img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.gallery-table p {
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 500;
+}
+

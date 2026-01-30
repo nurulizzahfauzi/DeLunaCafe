@@ -1,0 +1,120 @@
+/* Additional styles for menu page */
+.menu-page {
+    padding-top: 80px; /* Account for fixed navbar */
+    background: #f9f5f0; /* Cream background */
+    min-height: 100vh;
+}
+
+.menu-hero {
+    background: linear-gradient(rgba(58, 42, 30, 0.8), rgba(58, 42, 30, 0.9)), url('images/homepagepic1.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 50px;
+}
+
+.menu-hero-content {
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.menu-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.menu-hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.menu-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px 60px;
+}
+
+.menu-section {
+    margin-bottom: 60px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #3a2a1e;
+    text-align: center;
+    margin-bottom: 10px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: #c19a6b;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 20px;
+}
+
+.menu-table td {
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    vertical-align: top;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-table td:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.menu-img {
+    width: 100%;
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.menu-table h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #3a2a1e;
+    margin-bottom: 5px;
+}
+
+.menu-table p {
+    font-size: 14px;
+    color: #555;
+}
+
+.price {
+    float: right;
+    font-weight: bold;
+    color: #3a2a1e;
+}
